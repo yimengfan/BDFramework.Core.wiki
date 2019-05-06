@@ -1,1 +1,2 @@
-Welcome to the BDFramework.Core wiki!
+# 希望代码带给你的不只是饭碗，还有快乐！
+## 也希望你能将开源的精神传递下去，帮助更多的人~
