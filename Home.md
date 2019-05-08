@@ -1,1 +1,1 @@
-Welcome to the BDFramework.Core wiki!
+希望你永远热爱游戏行业~
