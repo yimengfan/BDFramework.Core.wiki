@@ -1,4 +1,4 @@
-2019.5.22 00:25
+2019.6.2 20.22
 email: 755737878@qq.com
 1.增加一个可寻址的加载系统，资源无论在StreamingAssets Persistent都可以寻址到
 2.移除一些Update接口 不再进行支持，Update相关逻辑用协程进行模拟。
