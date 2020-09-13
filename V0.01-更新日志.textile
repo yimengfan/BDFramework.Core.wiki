@@ -9,7 +9,6 @@ version:1.0.2
 2.优化assetbundle build v2版本的打包速度，尝试加入ScriptableBuildPipeline
 3.修复ILR模式下部分Binding失效的问题
 4.修复ILR下 部分子类实参 传参到父类形参 导致的构造函数未调用问题
-
 -------------------------------------------------------------------------------
 2020.7.18：
 1.assetbundle打包加载v2_experiment版本，核心重构完成，并增加config自由切换。
