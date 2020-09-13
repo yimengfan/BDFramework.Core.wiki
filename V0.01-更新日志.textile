@@ -1,6 +1,6 @@
 date:2020.9.13
 version:1.0.2
-1.assetbundle,build v2版本加入增量打包，减少版本构建时间
+1.assetbundle build v2_experiment版本加入增量打包，减少增量版本构建时间。
 2.增加OverrideUIComponent编辑器，劫持默认创建ui组件功能，从而设置默认属性
 3.升级ILRuntime到1.6.4
 -------------------------------------------------------------------------------
