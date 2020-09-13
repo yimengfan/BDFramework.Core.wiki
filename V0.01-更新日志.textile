@@ -1,3 +1,9 @@
+date:2020.9.13
+version:1.0.2
+1.assetbundle,build v2版本加入增量打包，减少版本构建时间
+2.增加OverrideUIComponent编辑器，劫持默认创建ui组件功能，从而设置默认属性
+3.升级ILRuntime到1.6.4
+-------------------------------------------------------------------------------
 2020.8.9
 1.将分支2019.4 升级为默认分支，2018不再添加新功能，只做bug修改。
 2.优化assetbundle build v2版本的打包速度，尝试加入ScriptableBuildPipeline
